@@ -18,13 +18,24 @@ Castellan is a real-time governance layer for autonomous AI agents. It instrumen
 
 ## Product Screenshots
 
-| Landing Page | Trust Dashboard |
-|---|---|
-| ![Landing](docs/screenshots/landing.png) | ![Dashboard](docs/screenshots/dashboard.png) |
-
-| Live Intervention | Decision Replay |
-|---|---|
-| ![Intervention](docs/screenshots/intervention.png) | ![Chronicle](docs/screenshots/chronicle.png) |
+<table width="100%">
+  <tr>
+    <td width="50%" align="center"><b>Landing Page</b></td>
+    <td width="50%" align="center"><b>Trust Dashboard</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/landing.png" width="100%" alt="Landing Page" /></td>
+    <td width="50%"><img src="docs/screenshots/dashboard.png" width="100%" alt="Trust Dashboard" /></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><b>Live Intervention</b></td>
+    <td width="50%" align="center"><b>Decision Replay</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/intervention.png" width="100%" alt="Live Intervention" /></td>
+    <td width="50%"><img src="docs/screenshots/chronicle.png" width="100%" alt="Decision Replay" /></td>
+  </tr>
+</table>
 
 ---
 
@@ -125,7 +136,7 @@ flowchart TD
     |  KILLED / THROTTLED    |                      |                      |
     | <--------------------------------------------- |                      |
     |                        |                      |  record incident     |
-    |                        |                      | -------------------> |
+    |                        | -------------------> |                      |
     |                        |                      |                      |  build timeline
     |                        |                      |                      |  generate report
     |                        |                      |                      |
