@@ -1,0 +1,15 @@
+version: '3.8'
+services:
+  castellan-db:
+    image: postgres:16-alpine
+    container_name: castellan-postgres
+    environment:
+      POSTGRES_DB: castellan
+      POSTGRES_USER: castellan
+      POSTGRES_PASSWORD: castellan_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - castellan_pg_data:/var/lib/postgresql/data
+volumes:
+  castellan_pg_data:
