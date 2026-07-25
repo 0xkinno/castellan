@@ -43,6 +43,8 @@ Castellan is a real-time governance layer for autonomous AI agents. It instrumen
 
 | Resource | Link |
 |---|---|
+| **Live Demo** | [castellan-25.vercel.app/](https://castellan-25.vercel.app/) |
+| **Video Demo** | [Youtube](https://youtu.be/qnXICYs801Y?si=9ffQVGdJTtDyLhEx) |
 | **Landing Page** | [localhost:3000](http://localhost:3000) |
 | **Governance Dashboard** | [localhost:3000/dashboard](http://localhost:3000/dashboard) |
 | **Backend API Docs** | [localhost:8001/docs](http://localhost:8001/docs) |
